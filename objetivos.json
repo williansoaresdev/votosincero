@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-09",
+  "atualizado_em": "2026-12-04",
   "governo": {
     "nome": "Governo Lula (candidato 13)",
     "mandato_inicio": "2027-01-01",
@@ -201,6 +201,25 @@
               "tipo": "imprensa"
             }
           ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "O programa segue com pagamentos em novembro/2026. Em 04/11 o ministro Leonardo Barchini disse que o MEC está na fase final de elaboração do Pé-de-Meia Universitário, com implementação prevista para 2027, e quer estender o programa a todos os estudantes da rede pública. É um anúncio: ainda não há ato, orçamento nem calendário de pagamento do novo benefício.",
+          "fontes": [
+            {
+              "titulo": "Leonardo Barchini: \"Estamos comprometidos a expandir o Pé-de-Meia para todos os estudantes da rede pública\" (Agência Gov)",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/leonardo-barchini-201cestamos-comprometidos-a-expandir-o-pe-de-meia-para-todos-os-estudantes-da-rede-publica201d",
+              "tipo": "oficial",
+              "data": "2026-11-04"
+            },
+            {
+              "titulo": "Parcela do Pé-de-Meia começa a ser paga nesta segunda (23) (Agência Gov)",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/parcela-do-pe-de-meia-comeca-a-ser-paga-nesta-segunda-23",
+              "tipo": "oficial",
+              "data": "2026-11-23"
+            }
+          ]
         }
       ]
     },
@@ -388,6 +407,25 @@
               "titulo": "Orçamento de 2027 tem estimativa de superávit de R$ 83,4 bilhões (Diário de Pernambuco)",
               "url": "https://www.diariodepernambuco.com.br/economia/2026/08/11722740-orcamento-de-2027-tem-estimativa-de-superavit-de-rs-834-bilhoes.html",
               "tipo": "imprensa"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "mantido",
+          "resumo": "O relatório do 5º bimestre (24-25/11/2026) reduziu a contenção de gastos para R$ 12,6 bilhões após um pacote fiscal que retira até R$ 10,5 bilhões em subsídios ao diesel do cálculo da meta de 2026; a previsão de déficit real, porém, subiu. A IFI (set/2026) já via risco de descumprimento da meta mesmo após as exclusões legais. O arcabouço segue em vigor, mas o cumprimento depende de exceções.",
+          "fontes": [
+            {
+              "titulo": "Contenção de gastos cai para R$ 12,6 bi após pacote fiscal, mas previsão de déficit real sobe (Jornal do Comércio)",
+              "url": "https://www.jornaldocomercio.com/economia/2026/11/1271735-contencao-de-gastos-cai-para-rs-126-bi-apos-pacote-fiscal-mas-previsao-de-deficit-real-sobe.html",
+              "tipo": "imprensa",
+              "data": "2026-11-24"
+            },
+            {
+              "titulo": "Relatório de Acompanhamento Fiscal nº 116 (IFI, Senado)",
+              "url": "https://www12.senado.leg.br/ifi/pdf/raf116_set2026.pdf",
+              "tipo": "oficial",
+              "data": "2026-09-17"
             }
           ]
         }
@@ -907,6 +945,31 @@
               "data": "2026-03-05"
             }
           ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "cumprido",
+          "resumo": "A PEC 18/2025 foi promulgada em sessão solene do Congresso em 03/12/2026 como Emenda Constitucional 142/2026. O texto inclui o Sistema Único de Segurança Pública (Susp) na Constituição, protege os fundos de segurança contra bloqueios e destina 10% do superávit do Fundo Social do pré-sal ao setor. A redução da maioridade penal ficou de fora. A imprensa informa que Lula assinou medida provisória criando o Ministério da Segurança Pública, sob comando de Geraldo Alckmin; a instalação e a regulamentação ainda dependem do Congresso e de novos atos.",
+          "fontes": [
+            {
+              "titulo": "PEC da Segurança Pública é promulgada no Congresso Nacional (Ministério da Justiça e Segurança Pública)",
+              "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/pec-da-seguranca-publica-e-promulgada-no-congresso-nacional",
+              "tipo": "oficial",
+              "data": "2026-12-03"
+            },
+            {
+              "titulo": "Congresso promulga PEC da Segurança Pública (Exame)",
+              "url": "https://exame.com/brasil/congresso-promulga-pec-da-seguranca-publica/",
+              "tipo": "imprensa",
+              "data": "2026-12-03"
+            },
+            {
+              "titulo": "PEC da Segurança Pública é promulgada; veja o que muda e o que depende de regulamentação (O Tempo)",
+              "url": "https://www.otempo.com.br/politica/congresso/2026/12/3/pec-da-seguranca-publica-e-promulgada-veja-o-que-muda-e-o-que-depende-de-regulamentacao",
+              "tipo": "imprensa",
+              "data": "2026-12-03"
+            }
+          ]
         }
       ]
     },
@@ -953,6 +1016,19 @@
               "titulo": "Lula launches R$11 billion plan to asphyxiate Brazil's crime factions (Rio Times)",
               "url": "https://www.riotimesonline.com/lula-launches-r11-billion-plan-to-asphyxiate-brazils-crime-factions/",
               "tipo": "imprensa"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "Balanço de 200 dias do programa Brasil Contra o Crime Organizado, divulgado pelo Ministério da Justiça em 13/11/2026: prejuízo de R$ 7,3 bilhões às facções, mais de 40 mil profissionais mobilizados e quase 100 mil presos, segundo o governo (números do próprio governo, sem checagem independente). Não foram encontrados repasses do FIIS por estado.",
+          "fontes": [
+            {
+              "titulo": "Brasil Contra o Crime Organizado completa 200 dias: quase 100 mil presos e prejuízo de R$ 7,3 bi a facções (Agência Gov)",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/brasil-contra-o-crime-organizado-completa-200-dias-quase-100-mil-presos-e-prejuizo-de-r-7-3-bi-a-faccoes-criminosas",
+              "tipo": "oficial",
+              "data": "2026-11-13"
             }
           ]
         }
@@ -1278,6 +1354,29 @@
               "titulo": "O Plano Clima é consequência do compromisso do Brasil (IPAM)",
               "url": "https://ipam.org.br/?p=43292",
               "tipo": "outro"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "O SEEG divulgou que as emissões líquidas do Brasil em 2025 foram de 1,41 bilhão de toneladas de CO2e, queda de 9% sobre 2024 e o menor nível em mais de uma década, puxada pela queda do desmatamento; as brutas ficaram em 2,06 bilhões (-6%) e as do setor de energia subiram 1,2%. A fonte avalia o patamar como ainda insuficiente para a meta climática. Na COP31 o governo apresentou os resultados da primeira fase do Sistema Brasileiro de Comércio de Emissões.",
+          "fontes": [
+            {
+              "titulo": "Brasil registra menor nível de emissões de gases do efeito estufa em 16 anos; patamar é insuficiente para atingir meta (SBT News)",
+              "url": "https://sbtnews.sbt.com.br/noticia/brasil/brasil-registra-menor-nivel-de-emissoes-de-gases-do-efeito-estufa-em-16-anos-mas-patamar-e-insuficiente-para-atingir-meta-climatica",
+              "tipo": "imprensa"
+            },
+            {
+              "titulo": "Emissões de gases do efeito estufa: Brasil quase atinge meta climática (O Liberal)",
+              "url": "https://www.oliberal.com/variedades/emiss-es-de-gases-do-efeito-estufa-brasil-quase-atinge-meta-climatica-1.1185075",
+              "tipo": "imprensa",
+              "data": "2026-10-21"
+            },
+            {
+              "titulo": "Governo federal apresenta resultados da primeira fase do Sistema Brasileiro de Comércio de Emissões na COP31 (Agência Gov)",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-federal-apresenta-resultados-da-primeira-fase-da-implementacao-do-sistema-brasileiro-de-comercio-de-emissoes-na-cop31",
+              "tipo": "oficial"
             }
           ]
         }
@@ -1656,6 +1755,28 @@
               "tipo": "outro"
             }
           ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "Em novembro/2026 o Ministério da Defesa buscava cerca de US$ 1,05 bilhão junto à Suécia para a segunda fase do Gripen (em julho, Embraer e Saab firmaram acordo preliminar para produzir mais 20 caças no Brasil). A Embraer entregou um KC-390 e dois A-29 no 3º trimestre, com receita de defesa 22% maior. Deputados tentam blindar cerca de R$ 6,5 bilhões da Defesa contra cortes no Orçamento de 2027, o que ainda depende do Congresso. Fontes de imprensa especializada, sem comunicado oficial.",
+          "fontes": [
+            {
+              "titulo": "Defesa busca financiamento de US$ 1,05 bi junto à Suécia para a segunda fase do Gripen (Sociedade Militar)",
+              "url": "https://www.sociedademilitar.com.br/2026/11/ministerio-da-defesa-busca-financiamento-de-us-105-bilhao-junto-a-suecia-para-segunda-fase-do-projeto-gripen-colocando-expansao-da-frota-de-cacas-da-fab-na-agenda-do-governo-lula-afch.html",
+              "tipo": "imprensa"
+            },
+            {
+              "titulo": "Embraer aumenta receita militar em 22% com entrega de KC-390 e dois A-29 (Sociedade Militar)",
+              "url": "https://www.sociedademilitar.com.br/2026/11/embraer-aumenta-receita-militar-em-22-fatura-quase-r-2-bilhoes-em-defesa-trimestre-com-a-entrega-de-um-cargueiro-kc-390-millennium-e-dois-avioes-a-29-super-tucano-elz.html",
+              "tipo": "imprensa"
+            },
+            {
+              "titulo": "Deputados tentam blindar R$ 6,5 bi contra cortes em 2027 (Sociedade Militar)",
+              "url": "https://www.sociedademilitar.com.br/2026/11/deputados-tentam-blindar-r-65-bilhoes-contra-cortes-em-2027-para-preservar-cacas-gripen-cargueiros-kc-390-submarinos-e-novos-navios-de-guerra-do-brasil-afch.html",
+              "tipo": "imprensa"
+            }
+          ]
         }
       ]
     },
@@ -1940,6 +2061,29 @@
               "url": "https://www12.senado.leg.br/noticias/materias/2026/10/14/senado-aprova-fim-da-6x1-em-primeiro-turno",
               "tipo": "oficial",
               "data": "2026-10-14"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "Em 12/11/2026 o ministro Flávio Dino concedeu liminar (ainda sem referendo final do plenário do STF) que permite, na transição, distribuir as 42 horas semanais em cinco dias de até 8h24 sem hora extra para os 24 minutos, quando não houver acordo coletivo até 15/12, e retirou as travas mensais para as folgas. A jornada de 42 horas começa em 16/12/2026 e a de 40 horas em 16/12/2027. A AGU e a Câmara contestaram partes da decisão.",
+          "fontes": [
+            {
+              "titulo": "Dino autoriza jornada de 42 horas em escala 5x2 durante transição (Correio da Manhã)",
+              "url": "https://www.correiodamanha.com.br/politica/2026/11/334681-dino-autoriza-jornada-de-42-horas-em-escala-5x2-durante-transicao.html",
+              "tipo": "imprensa",
+              "data": "2026-11-12"
+            },
+            {
+              "titulo": "Dino decide que folgas após fim da 6x1 não precisam ser fruídas no mesmo mês (DGABC)",
+              "url": "https://www.dgabc.com.br/Noticia/4368434/dino-decide-que-folgas-apos-fim-da-6x1-nao-precisam-ser-fruidas-no-mesmo-mes",
+              "tipo": "imprensa"
+            },
+            {
+              "titulo": "AGU defende dispensa de liminar de Dino sobre escala 5x2 (Folha de Pernambuco)",
+              "url": "https://www.folhape.com.br/politica/agu-defende-dispensa-de-liminar-de-dino-sobre-escala-5x2/525724/",
+              "tipo": "imprensa"
             }
           ]
         }
@@ -2253,6 +2397,25 @@
               "titulo": "Governo, emendas parlamentares e orçamento participativo em 2027 (A Crítica)",
               "url": "https://acritica.net/politica/governo-emendas-parlamentares-orcamento-participativo-2027/",
               "tipo": "imprensa"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "nao_iniciado",
+          "resumo": "Não há proposta do governo para enfrentar a distorção das emendas. Em 26/11/2026 a Comissão Mista de Orçamento aprovou o relatório preliminar do Orçamento de 2027, que remaneja cerca de R$ 2,1 bilhões de despesas do Executivo para turbinar emendas (uma fonte cita R$ 209 bilhões, valor que parece erro de escala); a votação do relatório final é esperada na semana de 14/12. O STF (Dino) segue impondo regras de transparência, mas a mudança da resolução do Congresso não foi confirmada.",
+          "fontes": [
+            {
+              "titulo": "Comissão do Congresso aprova corte de R$ 2,1 bilhões em despesas do governo (Folha de Pernambuco)",
+              "url": "https://www.folhape.com.br/economia/comissao-do-congresso-aprova-corte-de-r-21-bilhoes-em-despesas-do/526389/",
+              "tipo": "imprensa",
+              "data": "2026-11-26"
+            },
+            {
+              "titulo": "Comissão aprova relatório do Orçamento; Braga promete recompor verbas (Congresso em Foco)",
+              "url": "https://www.congressoemfoco.com.br/noticia/131919/comissao-aprova-relatorio-do-orcamento-braga-promete-recompor-verbas",
+              "tipo": "imprensa",
+              "data": "2026-11-26"
             }
           ]
         }
@@ -2629,6 +2792,29 @@
               "url": "https://mercadoeconsumo.com.br/25/06/2025/economia/governo-eleva-mistura-do-etanol-na-gasolina-a-30-e-a-do-biodiesel-no-diesel-a-15/",
               "tipo": "imprensa",
               "data": "2025-06-25"
+            }
+          ]
+        },
+        {
+          "data": "2026-12-04",
+          "status": "em_andamento",
+          "resumo": "Correção da apuração anterior: o CNPE aprovou em 14/07/2026 a elevação temporária do etanol na gasolina de 30% para 32% (E32), por 180 dias prorrogáveis (vencimento próximo de janeiro/2027); há ação do MPF pedindo a suspensão. Em 13/07 o governo iniciou testes de biodiesel de B16 a B25; o B15 segue em vigor. O E35 ainda está em avaliação.",
+          "fontes": [
+            {
+              "titulo": "Conselho eleva de 30% para 32% teor de etanol na gasolina por 180 dias (Agência Brasil)",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/conselho-eleva-de-30-para-32-teor-de-etanol-na-gasolina-por-180-dias/",
+              "tipo": "imprensa",
+              "data": "2026-07-14"
+            },
+            {
+              "titulo": "Governo aprova aumento do etanol na gasolina para 32% (CNN Brasil)",
+              "url": "https://www.cnnbrasil.com.br/agro/governo-aprova-aumento-do-etanol-na-gasolina-para-32/",
+              "tipo": "imprensa"
+            },
+            {
+              "titulo": "UNICA se manifesta sobre ação do MPF que quer suspender decisão do E32 (Notícias Agrícolas)",
+              "url": "https://www.noticiasagricolas.com.br/noticia/425181",
+              "tipo": "imprensa"
             }
           ]
         }
