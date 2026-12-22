@@ -1,0 +1,84 @@
+name: Deploy Voto Sincero - Production
+
+on:
+  pull_request:
+    types:
+      - closed
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-votosincero-production
+  cancel-in-progress: false
+
+jobs:
+  deploy-production:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+
+    env:
+      VPS_HOST: ${{ secrets.PRODUCTION_VPS_HOST }}
+      VPS_USER: ${{ secrets.PRODUCTION_VPS_USER }}
+      VERSION: ${{ github.event.pull_request.merge_commit_sha }}
+
+    steps:
+      - name: Baixar codigo da branch main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Validar objetivos
+        run: |
+          set -Eeuo pipefail
+          python3 scripts/validar_objetivos.py
+
+      - name: Preparar SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.PRODUCTION_SSH_PRIVATE_KEY }}
+          KNOWN_HOSTS: ${{ secrets.PRODUCTION_KNOWN_HOSTS }}
+        run: |
+          set -Eeuo pipefail
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 644 "$HOME/.ssh/known_hosts"
+          eval "$(ssh-agent -s)"
+          printf '%s\n' "$SSH_PRIVATE_KEY" | ssh-add -
+          ssh-add -l
+          {
+            echo "SSH_AUTH_SOCK=$SSH_AUTH_SOCK"
+            echo "SSH_AGENT_PID=$SSH_AGENT_PID"
+          } >> "$GITHUB_ENV"
+
+      - name: Testar conexao SSH
+        run: |
+          set -Eeuo pipefail
+          ssh \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            -o PreferredAuthentications=publickey \
+            -o PasswordAuthentication=no \
+            "$VPS_USER@$VPS_HOST" \
+            "id && hostname"
+
+      - name: Enviar arquivos para production
+        run: |
+          set -Eeuo pipefail
+          rsync -az --delete \
+            --exclude '.git/' \
+            --exclude '.github/' \
+            --exclude '/integrity/' \
+            ./ \
+            "$VPS_USER@$VPS_HOST:/var/lib/orbe-deploy/votosincero/"
+
+      - name: Executar deploy controlado
+        run: |
+          set -Eeuo pipefail
+          ssh \
+            -o BatchMode=yes \
+            -o StrictHostKeyChecking=yes \
+            "$VPS_USER@$VPS_HOST" \
+            "sudo -n /usr/local/sbin/deploy-votosincero --apply '$VERSION'"
+
