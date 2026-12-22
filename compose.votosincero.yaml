@@ -9,7 +9,7 @@ services:
     container_name: votosincero
     restart: unless-stopped
     expose:
-      - "80"
+      - "21227"
     networks:
       - proxy
 
