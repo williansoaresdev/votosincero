@@ -1,0 +1,52 @@
+# Análises e instruções de trabalho geradas por IA
+/ai_changes/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+
+# Dependências e ambientes locais
+node_modules/
+venv/
+.venv/
+env/
+
+# Cache e arquivos temporários
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Logs e cobertura
+*.log
+logs/
+coverage/
+htmlcov/
+
+# Arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Estado local de ferramentas e containers
+.terraform/
+*.tfstate
+*.tfstate.*
+docker-compose.override.yml
+compose.override.yaml

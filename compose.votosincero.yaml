@@ -1,0 +1,19 @@
+services:
+  votosincero:
+    build:
+      context: .
+      dockerfile: Dockerfile.votosincero
+      args:
+        APP_ENV: ${APP_ENV:-production}
+    image: votosincero:initial
+    container_name: votosincero
+    restart: unless-stopped
+    expose:
+      - "21227"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
+
