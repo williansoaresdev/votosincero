@@ -17,6 +17,19 @@ function setupChrome() {
   });
 }
 
+async function showEnvironmentBadge() {
+  try {
+    const response = await fetch("./environment.txt", { cache: "no-store" });
+    if (!response.ok) return;
+    const environment = (await response.text()).trim();
+    if (environment === "staging") {
+      document.getElementById("environment-badge").hidden = false;
+    }
+  } catch (err) {
+    console.warn("Não foi possível identificar o ambiente", err);
+  }
+}
+
 // Rotas por hash: #/ (painel), #/o/<id> (objetivo), #/sobre (metodologia).
 function route() {
   const app = document.getElementById("app");
@@ -44,6 +57,7 @@ function route() {
 
 async function init() {
   setupChrome();
+  showEnvironmentBadge();
   try {
     db = await loadDatabase();
   } catch (err) {
