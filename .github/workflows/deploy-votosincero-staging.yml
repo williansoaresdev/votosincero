@@ -42,10 +42,12 @@ jobs:
             -e 's/^  votosincero:$/  votosincero-staging:/' \
             -e 's/^    image: votosincero:initial$/    image: votosincero-staging:initial/' \
             -e 's/^    container_name: votosincero$/    container_name: votosincero-staging/' \
+            -e 's|APP_ENV: .*|APP_ENV: staging|' \
             compose.votosincero.yaml
           grep -Fxq '  votosincero-staging:' compose.votosincero.yaml
           grep -Fxq '    image: votosincero-staging:initial' compose.votosincero.yaml
           grep -Fxq '    container_name: votosincero-staging' compose.votosincero.yaml
+          grep -Fxq '        APP_ENV: staging' compose.votosincero.yaml
 
       - name: Preparar SSH
         env:
