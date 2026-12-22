@@ -1,0 +1,10 @@
+.git
+.github
+.claude
+scripts
+README.md
+LICENSE
+planos_governo.xlsx
+Dockerfile.votosincero
+compose.votosincero.yaml
+
