@@ -4,12 +4,12 @@ services:
       context: .
       dockerfile: Dockerfile.votosincero
       args:
-        APP_ENV: ${APP_ENV:-production}
+        APP_ENV: ${APP_ENV:-staging}
     image: votosincero:initial
     container_name: votosincero
     restart: unless-stopped
     expose:
-      - "80"
+      - "21227"
     networks:
       - proxy
 
